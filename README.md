@@ -68,3 +68,5 @@ This project demonstrates practical skills in:
 - Predictive Analytics
 - Dashboard Storytelling
 - Machine Learning Integration
+- <img width="914" height="804" alt="Screenshot 2026-05-27 015056" src="https://github.com/user-attachments/assets/7e2dcc1b-9444-49b4-a5b3-40c997bc706c" />
+
